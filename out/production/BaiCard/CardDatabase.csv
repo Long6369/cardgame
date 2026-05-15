@@ -1,0 +1,8 @@
+﻿Name,ManaCost,Power,Type,Description
+Chém Gió,5,20,ATTACK,Tấn công vật lý cơ bản bằng lời nói.
+Hỏa Cầu,15,50,ATTACK,Tạo ra một quả cầu lửa gây sát thương lớn.
+Trảm Thiên,30,100,ATTACK,Kỹ năng tối thượng phá hủy mọi thứ.
+Băng Bó,10,30,HEAL,Hồi phục vết thương nhẹ.
+Thần Chú Trị Thương,20,60,HEAL,Sử dụng phép thuật để hồi máu diện rộng.
+Khiên Gỗ,5,15,DEFEND,Tăng giáp bảo vệ bản thân khỏi đòn đánh.
+Hào Quang Bảo Vệ,25,80,DEFEND,Tạo lớp chắn phép thuật cực mạnh.
